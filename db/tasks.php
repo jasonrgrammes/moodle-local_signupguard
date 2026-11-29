@@ -3,10 +3,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $tasks = [[
- 'classname' => '\\local_signupguard\\task\\scan',
- 'minute' => '*',
- 'hour' => '*',
- 'day' => '*',
- 'month' => '*',
- 'dayofweek' => '*',
+    'classname' => '\\local_signupguard\\task\\scan',
+    'minute' => '*',
+    'hour' => '*',
+    'day' => '*',
+    'month' => '*',
+    'dayofweek' => '*',
 ]];
